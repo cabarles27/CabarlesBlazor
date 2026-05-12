@@ -1,0 +1,155 @@
+﻿@page "/AddStudent"
+@rendermode InteractiveServer
+@using Domain.Queries
+@using Domain.Commands
+@using Domain.Models
+@inject ICreateStudent create
+@inject IUpdateStudent update
+@inject IDeleteStudent delete
+@inject IGetAllStudents getAll
+@inject IReadStudentById read
+ 
+<PageTitle>Student Management</PageTitle>
+
+<div class="container mt-4">
+    <div class="row mb-4">
+        <div class="col">
+            <h2>Student Management</h2>
+        </div>
+    </div>
+
+    <div class="card mb-4">
+        <div class="card-body">
+            <div class="row g-3">
+                <div class="col-md-3">
+                    <input class="form-control" placeholder="First Name" @bind="student.FirstName" />
+                </div>
+                <div class="col-md-3">
+                    <input class="form-control" placeholder="Last Name" @bind="student.LastName" />
+                </div>
+                <div class="col-md-2">
+                    <input class="form-control" type="number" placeholder="Age" @bind="student.Age" />
+                </div>
+                <div class="col-md-3">
+                    <input class="form-control" placeholder="Course" @bind="student.Course" />
+                </div>
+                <div class="col-md-3 d-grid gap-2">
+                    <button class="btn btn-success" @onclick="SaveStudent">
+                        @(isEditing ? "Save" : "Add Student")
+                    </button>
+                    <button class="btn btn-secondary" @onclick="CancelForm">Cancel</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row mb-3">
+        <div class="col-md-4">
+            <input class="form-control" placeholder="Search by name or ID..." 
+                   @bind="searchText" @bind:event="oninput" />
+        </div>
+    </div>
+
+    <table class="table table-bordered">
+        <thead class="table-dark">
+            <tr>
+                <th>ID</th>
+                <th>First Name</th>
+                <th>Last Name</th>
+                <th>Age</th>
+                <th>Course</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var stu in filteredStudents)
+            {
+                <tr>
+                    <td>@stu.StudentId</td>
+                    <td>@stu.FirstName</td>
+                    <td>@stu.LastName</td>
+                    <td>@stu.Age</td>
+                    <td>@stu.Course</td>
+                    <td>
+                        <button class="btn btn-warning btn-sm"
+                                @onclick="() => ShowEditModal(stu)">
+                            Edit
+                        </button>
+
+                        <button class="btn btn-danger btn-sm"
+                                @onclick="() => Delete(stu.StudentId)">
+                            Delete
+                        </button>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
+
+@code {
+    private List<StudentModel> students = new();
+    private StudentModel student = new();
+    private bool isEditing = false;
+    private string searchText = string.Empty;
+
+    private IEnumerable<StudentModel> filteredStudents => string.IsNullOrWhiteSpace(searchText)
+        ? students
+        : students.Where(s =>
+            s.FirstName.Contains(searchText, StringComparison.OrdinalIgnoreCase) ||
+            s.StudentId.ToString().Contains(searchText));
+
+    protected override async Task OnInitializedAsync()
+    {
+        await LoadStudents();
+    }
+
+    async Task LoadStudents()
+    {
+        var result = await getAll.ExecuteAsync();
+        students = result?.ToList() ?? new();
+    }
+
+    void ShowEditModal(StudentModel stu)
+    {
+        student = new StudentModel
+        {
+            StudentId = stu.StudentId,
+            FirstName = stu.FirstName,
+            LastName = stu.LastName,
+            Age = stu.Age,
+            Course = stu.Course
+        };
+        isEditing = true;
+    }
+
+    async Task SaveStudent()
+    {
+        if (isEditing)
+        {
+            await update.ExecuteAsync(student);
+        }
+        else
+        {
+            await create.ExecuteAsync(student);
+        }
+
+        student = new StudentModel();
+        isEditing = false;
+
+        await LoadStudents();
+    }
+
+    void CancelForm()
+    {
+        student = new StudentModel();
+        isEditing = false;
+    }
+
+    async Task Delete(int id)
+    {
+        var stu = new StudentModel { StudentId = id };
+        await delete.ExecuteAsync(id);
+        await LoadStudents();
+    }
+}

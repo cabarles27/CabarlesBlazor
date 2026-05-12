@@ -1,0 +1,661 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\New folder\\CabarlesIPT102\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A4444444-4444-4444-4444-444444444444}|CabarlesWPF\\CabarlesWPF.csproj|d:\\new folder\\cabarlesipt102\\cabarleswpf\\viewmodels\\addstudentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4444444-4444-4444-4444-444444444444}|CabarlesWPF\\CabarlesWPF.csproj|solutionrelative:cabarleswpf\\viewmodels\\addstudentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4444444-4444-4444-4444-444444444444}|CabarlesWPF\\CabarlesWPF.csproj|d:\\new folder\\cabarlesipt102\\cabarleswpf\\commands\\deletestudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4444444-4444-4444-4444-444444444444}|CabarlesWPF\\CabarlesWPF.csproj|solutionrelative:cabarleswpf\\commands\\deletestudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4444444-4444-4444-4444-444444444444}|CabarlesWPF\\CabarlesWPF.csproj|d:\\new folder\\cabarlesipt102\\cabarleswpf\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4444444-4444-4444-4444-444444444444}|CabarlesWPF\\CabarlesWPF.csproj|solutionrelative:cabarleswpf\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2222222-2222-2222-2222-222222222222}|Repository\\Repository.csproj|d:\\new folder\\cabarlesipt102\\repository\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2222222-2222-2222-2222-222222222222}|Repository\\Repository.csproj|solutionrelative:repository\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2222222-2222-2222-2222-222222222222}|Repository\\Repository.csproj|d:\\new folder\\cabarlesipt102\\repository\\repository.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A2222222-2222-2222-2222-222222222222}|Repository\\Repository.csproj|solutionrelative:repository\\repository.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|StudentData||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3333333-3333-3333-3333-333333333333}|Framework\\Framework.csproj|d:\\new folder\\cabarlesipt102\\framework\\commands\\deletestudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3333333-3333-3333-3333-333333333333}|Framework\\Framework.csproj|solutionrelative:framework\\commands\\deletestudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4444444-4444-4444-4444-444444444444}|CabarlesWPF\\CabarlesWPF.csproj|d:\\new folder\\cabarlesipt102\\cabarleswpf\\commands\\addstudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4444444-4444-4444-4444-444444444444}|CabarlesWPF\\CabarlesWPF.csproj|solutionrelative:cabarleswpf\\commands\\addstudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|d:\\new folder\\cabarlesipt102\\blazor\\cabarlesblazor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|solutionrelative:blazor\\cabarlesblazor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4444444-4444-4444-4444-444444444444}|CabarlesWPF\\CabarlesWPF.csproj|d:\\new folder\\cabarlesipt102\\cabarleswpf\\views\\addstudentview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A4444444-4444-4444-4444-444444444444}|CabarlesWPF\\CabarlesWPF.csproj|solutionrelative:cabarleswpf\\views\\addstudentview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|d:\\new folder\\cabarlesipt102\\blazor\\cabarlesblazor\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|solutionrelative:blazor\\cabarlesblazor\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4444444-4444-4444-4444-444444444444}|CabarlesWPF\\CabarlesWPF.csproj|d:\\new folder\\cabarlesipt102\\cabarleswpf\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A4444444-4444-4444-4444-444444444444}|CabarlesWPF\\CabarlesWPF.csproj|solutionrelative:cabarleswpf\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|d:\\new folder\\cabarlesipt102\\blazor\\cabarlesblazor\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|solutionrelative:blazor\\cabarlesblazor\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|d:\\new folder\\cabarlesipt102\\blazor\\cabarlesblazor\\components\\pages\\addstudent.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|solutionrelative:blazor\\cabarlesblazor\\components\\pages\\addstudent.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|d:\\new folder\\cabarlesipt102\\blazor\\cabarlesblazor\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|solutionrelative:blazor\\cabarlesblazor\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1111111-1111-1111-1111-111111111111}|Domain\\Domain.csproj|d:\\new folder\\cabarlesipt102\\domain\\queries\\igetallstudents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1111111-1111-1111-1111-111111111111}|Domain\\Domain.csproj|solutionrelative:domain\\queries\\igetallstudents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1111111-1111-1111-1111-111111111111}|Domain\\Domain.csproj|d:\\new folder\\cabarlesipt102\\domain\\models\\studentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1111111-1111-1111-1111-111111111111}|Domain\\Domain.csproj|solutionrelative:domain\\models\\studentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1111111-1111-1111-1111-111111111111}|Domain\\Domain.csproj|d:\\new folder\\cabarlesipt102\\domain\\commands\\ideletestudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1111111-1111-1111-1111-111111111111}|Domain\\Domain.csproj|solutionrelative:domain\\commands\\ideletestudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1111111-1111-1111-1111-111111111111}|Domain\\Domain.csproj|d:\\new folder\\cabarlesipt102\\domain\\queries\\ireadstudentbyid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1111111-1111-1111-1111-111111111111}|Domain\\Domain.csproj|solutionrelative:domain\\queries\\ireadstudentbyid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|d:\\new folder\\cabarlesipt102\\blazor\\cabarlesblazor\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|solutionrelative:blazor\\cabarlesblazor\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|d:\\new folder\\cabarlesipt102\\blazor\\cabarlesblazor\\cabarlesblazor.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|solutionrelative:blazor\\cabarlesblazor\\cabarlesblazor.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|d:\\new folder\\cabarlesipt102\\blazor\\cabarlesblazor\\components\\account\\pages\\confirmemailchange.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|solutionrelative:blazor\\cabarlesblazor\\components\\account\\pages\\confirmemailchange.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|d:\\new folder\\cabarlesipt102\\blazor\\cabarlesblazor\\components\\account\\identitycomponentsendpointroutebuilderextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|solutionrelative:blazor\\cabarlesblazor\\components\\account\\identitycomponentsendpointroutebuilderextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|d:\\new folder\\cabarlesipt102\\blazor\\cabarlesblazor\\properties\\servicedependencies.local.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|solutionrelative:blazor\\cabarlesblazor\\properties\\servicedependencies.local.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|d:\\new folder\\cabarlesipt102\\blazor\\cabarlesblazor\\properties\\servicedependencies.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|solutionrelative:blazor\\cabarlesblazor\\properties\\servicedependencies.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|d:\\new folder\\cabarlesipt102\\blazor\\cabarlesblazor\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|solutionrelative:blazor\\cabarlesblazor\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|d:\\new folder\\cabarlesipt102\\blazor\\cabarlesblazor\\components\\account\\passkeyoperation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|solutionrelative:blazor\\cabarlesblazor\\components\\account\\passkeyoperation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|d:\\new folder\\cabarlesipt102\\blazor\\cabarlesblazor\\components\\account\\pages\\resetpassword.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|solutionrelative:blazor\\cabarlesblazor\\components\\account\\pages\\resetpassword.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|d:\\new folder\\cabarlesipt102\\blazor\\cabarlesblazor\\components\\account\\pages\\forgotpasswordconfirmation.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|solutionrelative:blazor\\cabarlesblazor\\components\\account\\pages\\forgotpasswordconfirmation.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|d:\\new folder\\cabarlesipt102\\blazor\\cabarlesblazor\\components\\account\\pages\\forgotpassword.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|solutionrelative:blazor\\cabarlesblazor\\components\\account\\pages\\forgotpassword.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|d:\\new folder\\cabarlesipt102\\blazor\\cabarlesblazor\\components\\account\\pages\\externallogin.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|solutionrelative:blazor\\cabarlesblazor\\components\\account\\pages\\externallogin.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|d:\\new folder\\cabarlesipt102\\blazor\\cabarlesblazor\\components\\account\\pages\\confirmemail.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|solutionrelative:blazor\\cabarlesblazor\\components\\account\\pages\\confirmemail.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|d:\\new folder\\cabarlesipt102\\blazor\\cabarlesblazor\\components\\account\\pages\\accessdenied.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|solutionrelative:blazor\\cabarlesblazor\\components\\account\\pages\\accessdenied.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|d:\\new folder\\cabarlesipt102\\blazor\\cabarlesblazor\\components\\account\\pages\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|solutionrelative:blazor\\cabarlesblazor\\components\\account\\pages\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|d:\\new folder\\cabarlesipt102\\blazor\\cabarlesblazor\\components\\account\\identityrevalidatingauthenticationstateprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|solutionrelative:blazor\\cabarlesblazor\\components\\account\\identityrevalidatingauthenticationstateprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|d:\\new folder\\cabarlesipt102\\blazor\\cabarlesblazor\\components\\account\\identityredirectmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|solutionrelative:blazor\\cabarlesblazor\\components\\account\\identityredirectmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|d:\\new folder\\cabarlesipt102\\blazor\\cabarlesblazor\\components\\account\\identitynoopemailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43C85C1D-4AB9-40BB-B7CC-EA27BDD927DF}|Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj|solutionrelative:blazor\\cabarlesblazor\\components\\account\\identitynoopemailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3333333-3333-3333-3333-333333333333}|Framework\\Framework.csproj|d:\\new folder\\cabarlesipt102\\framework\\framework.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A3333333-3333-3333-3333-333333333333}|Framework\\Framework.csproj|solutionrelative:framework\\framework.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2222222-2222-2222-2222-222222222222}|Repository\\Repository.csproj|d:\\new folder\\cabarlesipt102\\repository\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2222222-2222-2222-2222-222222222222}|Repository\\Repository.csproj|solutionrelative:repository\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5555555-5555-5555-5555-555555555555}|StudentData\\StudentData.sqlproj|D:\\New folder\\CabarlesIPT102\\StudentData\\StudentData.sqlproj||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|0032459b-05d4-453a-8918-372d533c7e42",
+      "RelativeMoniker": "D:0:0:{A5555555-5555-5555-5555-555555555555}|StudentData\\StudentData.sqlproj|solutionrelative:StudentData\\StudentData.sqlproj||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|0032459b-05d4-453a-8918-372d533c7e42"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Repository.csproj",
+              "DocumentMoniker": "D:\\New folder\\CabarlesIPT102\\Repository\\Repository.csproj",
+              "RelativeDocumentMoniker": "Repository\\Repository.csproj",
+              "ToolTip": "D:\\New folder\\CabarlesIPT102\\Repository\\Repository.csproj",
+              "RelativeToolTip": "Repository\\Repository.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-02T00:22:40.156Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "D:\\New folder\\CabarlesIPT102\\CabarlesWPF\\App.xaml.cs",
+              "RelativeDocumentMoniker": "CabarlesWPF\\App.xaml.cs",
+              "ToolTip": "D:\\New folder\\CabarlesIPT102\\CabarlesWPF\\App.xaml.cs",
+              "RelativeToolTip": "CabarlesWPF\\App.xaml.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T02:46:57.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "D:\\New folder\\CabarlesIPT102\\Repository\\Repository.cs",
+              "RelativeDocumentMoniker": "Repository\\Repository.cs",
+              "ToolTip": "D:\\New folder\\CabarlesIPT102\\Repository\\Repository.cs",
+              "RelativeToolTip": "Repository\\Repository.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T00:31:25.504Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AddStudentViewModel.cs",
+              "DocumentMoniker": "D:\\New folder\\CabarlesIPT102\\CabarlesWPF\\ViewModels\\AddStudentViewModel.cs",
+              "RelativeDocumentMoniker": "CabarlesWPF\\ViewModels\\AddStudentViewModel.cs",
+              "ToolTip": "D:\\New folder\\CabarlesIPT102\\CabarlesWPF\\ViewModels\\AddStudentViewModel.cs",
+              "RelativeToolTip": "CabarlesWPF\\ViewModels\\AddStudentViewModel.cs",
+              "ViewState": "AgIAAM8AAAAAAAAAAAAmwNkAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T00:27:26.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DeleteStudentCommand.cs",
+              "DocumentMoniker": "D:\\New folder\\CabarlesIPT102\\CabarlesWPF\\Commands\\DeleteStudentCommand.cs",
+              "RelativeDocumentMoniker": "CabarlesWPF\\Commands\\DeleteStudentCommand.cs",
+              "ToolTip": "D:\\New folder\\CabarlesIPT102\\CabarlesWPF\\Commands\\DeleteStudentCommand.cs",
+              "RelativeToolTip": "CabarlesWPF\\Commands\\DeleteStudentCommand.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAA4wBEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T12:12:22.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DeleteStudent.cs",
+              "DocumentMoniker": "D:\\New folder\\CabarlesIPT102\\Framework\\Commands\\DeleteStudent.cs",
+              "RelativeDocumentMoniker": "Framework\\Commands\\DeleteStudent.cs",
+              "ToolTip": "D:\\New folder\\CabarlesIPT102\\Framework\\Commands\\DeleteStudent.cs",
+              "RelativeToolTip": "Framework\\Commands\\DeleteStudent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T04:41:04.752Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StudentData",
+              "DocumentMoniker": "D:\\New folder\\CabarlesIPT102\\StudentData\\StudentData.sqlproj",
+              "RelativeDocumentMoniker": "StudentData\\StudentData.sqlproj",
+              "ToolTip": "D:\\New folder\\CabarlesIPT102\\StudentData\\StudentData.sqlproj",
+              "RelativeToolTip": "StudentData\\StudentData.sqlproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-06T05:27:31.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\Program.cs",
+              "RelativeDocumentMoniker": "Blazor\\CabarlesBlazor\\Program.cs",
+              "ToolTip": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\Program.cs",
+              "RelativeToolTip": "Blazor\\CabarlesBlazor\\Program.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAADMAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T03:16:02.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AddStudentView.xaml",
+              "DocumentMoniker": "D:\\New folder\\CabarlesIPT102\\CabarlesWPF\\Views\\AddStudentView.xaml",
+              "RelativeDocumentMoniker": "CabarlesWPF\\Views\\AddStudentView.xaml",
+              "ToolTip": "D:\\New folder\\CabarlesIPT102\\CabarlesWPF\\Views\\AddStudentView.xaml",
+              "RelativeToolTip": "CabarlesWPF\\Views\\AddStudentView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-11T12:30:22.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AddStudentCommand.cs",
+              "DocumentMoniker": "D:\\New folder\\CabarlesIPT102\\CabarlesWPF\\Commands\\AddStudentCommand.cs",
+              "RelativeDocumentMoniker": "CabarlesWPF\\Commands\\AddStudentCommand.cs",
+              "ToolTip": "D:\\New folder\\CabarlesIPT102\\CabarlesWPF\\Commands\\AddStudentCommand.cs",
+              "RelativeToolTip": "CabarlesWPF\\Commands\\AddStudentCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T04:39:31.483Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Blazor\\CabarlesBlazor\\appsettings.Development.json",
+              "ToolTip": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\appsettings.Development.json",
+              "RelativeToolTip": "Blazor\\CabarlesBlazor\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-06T03:16:36.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\appsettings.json",
+              "RelativeDocumentMoniker": "Blazor\\CabarlesBlazor\\appsettings.json",
+              "ToolTip": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\appsettings.json",
+              "RelativeToolTip": "Blazor\\CabarlesBlazor\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-06T03:15:40.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\New folder\\CabarlesIPT102\\CabarlesWPF\\appsettings.json",
+              "RelativeDocumentMoniker": "CabarlesWPF\\appsettings.json",
+              "ToolTip": "D:\\New folder\\CabarlesIPT102\\CabarlesWPF\\appsettings.json",
+              "RelativeToolTip": "CabarlesWPF\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAIAQAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-02T11:51:31.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AddStudent.razor",
+              "DocumentMoniker": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\Components\\Pages\\AddStudent.razor",
+              "RelativeDocumentMoniker": "Blazor\\CabarlesBlazor\\Components\\Pages\\AddStudent.razor",
+              "ToolTip": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\Components\\Pages\\AddStudent.razor",
+              "RelativeToolTip": "Blazor\\CabarlesBlazor\\Components\\Pages\\AddStudent.razor",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-06T03:38:42.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IReadStudentById.cs",
+              "DocumentMoniker": "D:\\New folder\\CabarlesIPT102\\Domain\\Queries\\IReadStudentById.cs",
+              "RelativeDocumentMoniker": "Domain\\Queries\\IReadStudentById.cs",
+              "ToolTip": "D:\\New folder\\CabarlesIPT102\\Domain\\Queries\\IReadStudentById.cs",
+              "RelativeToolTip": "Domain\\Queries\\IReadStudentById.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T04:27:35.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "StudentModel.cs",
+              "DocumentMoniker": "D:\\New folder\\CabarlesIPT102\\Domain\\Models\\StudentModel.cs",
+              "RelativeDocumentMoniker": "Domain\\Models\\StudentModel.cs",
+              "ToolTip": "D:\\New folder\\CabarlesIPT102\\Domain\\Models\\StudentModel.cs",
+              "RelativeToolTip": "Domain\\Models\\StudentModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T04:36:25.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "Blazor\\CabarlesBlazor\\Components\\Layout\\NavMenu.razor",
+              "ToolTip": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "Blazor\\CabarlesBlazor\\Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAqwDAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-06T05:23:11.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IDeleteStudent.cs",
+              "DocumentMoniker": "D:\\New folder\\CabarlesIPT102\\Domain\\Commands\\IDeleteStudent.cs",
+              "RelativeDocumentMoniker": "Domain\\Commands\\IDeleteStudent.cs",
+              "ToolTip": "D:\\New folder\\CabarlesIPT102\\Domain\\Commands\\IDeleteStudent.cs",
+              "RelativeToolTip": "Domain\\Commands\\IDeleteStudent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T04:40:46.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IGetAllStudents.cs",
+              "DocumentMoniker": "D:\\New folder\\CabarlesIPT102\\Domain\\Queries\\IGetAllStudents.cs",
+              "RelativeDocumentMoniker": "Domain\\Queries\\IGetAllStudents.cs",
+              "ToolTip": "D:\\New folder\\CabarlesIPT102\\Domain\\Queries\\IGetAllStudents.cs",
+              "RelativeToolTip": "Domain\\Queries\\IGetAllStudents.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T04:41:00.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "serviceDependencies.json",
+              "DocumentMoniker": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\Properties\\serviceDependencies.json",
+              "RelativeDocumentMoniker": "Blazor\\CabarlesBlazor\\Properties\\serviceDependencies.json",
+              "ToolTip": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\Properties\\serviceDependencies.json",
+              "RelativeToolTip": "Blazor\\CabarlesBlazor\\Properties\\serviceDependencies.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-06T04:14:29.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Blazor\\CabarlesBlazor\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Blazor\\CabarlesBlazor\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-06T04:14:20.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CabarlesBlazor.csproj",
+              "DocumentMoniker": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj",
+              "RelativeDocumentMoniker": "Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj",
+              "ToolTip": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj",
+              "RelativeToolTip": "Blazor\\CabarlesBlazor\\CabarlesBlazor.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-06T04:13:20.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ConfirmEmailChange.razor",
+              "DocumentMoniker": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\Components\\Account\\Pages\\ConfirmEmailChange.razor",
+              "RelativeDocumentMoniker": "Blazor\\CabarlesBlazor\\Components\\Account\\Pages\\ConfirmEmailChange.razor",
+              "ToolTip": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\Components\\Account\\Pages\\ConfirmEmailChange.razor",
+              "RelativeToolTip": "Blazor\\CabarlesBlazor\\Components\\Account\\Pages\\ConfirmEmailChange.razor",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-06T03:57:04.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IdentityComponentsEndpointRouteBuilderExtensions.cs",
+              "DocumentMoniker": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\Components\\Account\\IdentityComponentsEndpointRouteBuilderExtensions.cs",
+              "RelativeDocumentMoniker": "Blazor\\CabarlesBlazor\\Components\\Account\\IdentityComponentsEndpointRouteBuilderExtensions.cs",
+              "ToolTip": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\Components\\Account\\IdentityComponentsEndpointRouteBuilderExtensions.cs",
+              "RelativeToolTip": "Blazor\\CabarlesBlazor\\Components\\Account\\IdentityComponentsEndpointRouteBuilderExtensions.cs",
+              "ViewState": "AgIAAJQAAAAAAAAAAAAQwFYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T03:00:15.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "serviceDependencies.local.json",
+              "DocumentMoniker": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\Properties\\serviceDependencies.local.json",
+              "RelativeDocumentMoniker": "Blazor\\CabarlesBlazor\\Properties\\serviceDependencies.local.json",
+              "ToolTip": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\Properties\\serviceDependencies.local.json",
+              "RelativeToolTip": "Blazor\\CabarlesBlazor\\Properties\\serviceDependencies.local.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-06T04:14:33.306Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "App.razor",
+              "DocumentMoniker": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\Components\\App.razor",
+              "RelativeDocumentMoniker": "Blazor\\CabarlesBlazor\\Components\\App.razor",
+              "ToolTip": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\Components\\App.razor",
+              "RelativeToolTip": "Blazor\\CabarlesBlazor\\Components\\App.razor",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-06T03:15:17.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "PasskeyOperation.cs",
+              "DocumentMoniker": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\Components\\Account\\PasskeyOperation.cs",
+              "RelativeDocumentMoniker": "Blazor\\CabarlesBlazor\\Components\\Account\\PasskeyOperation.cs",
+              "ToolTip": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\Components\\Account\\PasskeyOperation.cs",
+              "RelativeToolTip": "Blazor\\CabarlesBlazor\\Components\\Account\\PasskeyOperation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T03:14:44.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ResetPassword.razor",
+              "DocumentMoniker": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\Components\\Account\\Pages\\ResetPassword.razor",
+              "RelativeDocumentMoniker": "Blazor\\CabarlesBlazor\\Components\\Account\\Pages\\ResetPassword.razor",
+              "ToolTip": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\Components\\Account\\Pages\\ResetPassword.razor",
+              "RelativeToolTip": "Blazor\\CabarlesBlazor\\Components\\Account\\Pages\\ResetPassword.razor",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-06T03:13:23.661Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ForgotPasswordConfirmation.razor",
+              "DocumentMoniker": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\Components\\Account\\Pages\\ForgotPasswordConfirmation.razor",
+              "RelativeDocumentMoniker": "Blazor\\CabarlesBlazor\\Components\\Account\\Pages\\ForgotPasswordConfirmation.razor",
+              "ToolTip": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\Components\\Account\\Pages\\ForgotPasswordConfirmation.razor",
+              "RelativeToolTip": "Blazor\\CabarlesBlazor\\Components\\Account\\Pages\\ForgotPasswordConfirmation.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-06T03:12:58.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ForgotPassword.razor",
+              "DocumentMoniker": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\Components\\Account\\Pages\\ForgotPassword.razor",
+              "RelativeDocumentMoniker": "Blazor\\CabarlesBlazor\\Components\\Account\\Pages\\ForgotPassword.razor",
+              "ToolTip": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\Components\\Account\\Pages\\ForgotPassword.razor",
+              "RelativeToolTip": "Blazor\\CabarlesBlazor\\Components\\Account\\Pages\\ForgotPassword.razor",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-06T03:12:14.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ExternalLogin.razor",
+              "DocumentMoniker": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\Components\\Account\\Pages\\ExternalLogin.razor",
+              "RelativeDocumentMoniker": "Blazor\\CabarlesBlazor\\Components\\Account\\Pages\\ExternalLogin.razor",
+              "ToolTip": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\Components\\Account\\Pages\\ExternalLogin.razor",
+              "RelativeToolTip": "Blazor\\CabarlesBlazor\\Components\\Account\\Pages\\ExternalLogin.razor",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-06T03:10:26.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "AccessDenied.razor",
+              "DocumentMoniker": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\Components\\Account\\Pages\\AccessDenied.razor",
+              "RelativeDocumentMoniker": "Blazor\\CabarlesBlazor\\Components\\Account\\Pages\\AccessDenied.razor",
+              "ToolTip": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\Components\\Account\\Pages\\AccessDenied.razor",
+              "RelativeToolTip": "Blazor\\CabarlesBlazor\\Components\\Account\\Pages\\AccessDenied.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-06T03:09:11.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ConfirmEmail.razor",
+              "DocumentMoniker": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\Components\\Account\\Pages\\ConfirmEmail.razor",
+              "RelativeDocumentMoniker": "Blazor\\CabarlesBlazor\\Components\\Account\\Pages\\ConfirmEmail.razor",
+              "ToolTip": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\Components\\Account\\Pages\\ConfirmEmail.razor",
+              "RelativeToolTip": "Blazor\\CabarlesBlazor\\Components\\Account\\Pages\\ConfirmEmail.razor",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-06T03:05:16.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\Components\\Account\\Pages\\_Imports.razor",
+              "RelativeDocumentMoniker": "Blazor\\CabarlesBlazor\\Components\\Account\\Pages\\_Imports.razor",
+              "ToolTip": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\Components\\Account\\Pages\\_Imports.razor",
+              "RelativeToolTip": "Blazor\\CabarlesBlazor\\Components\\Account\\Pages\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-06T03:03:38.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "IdentityRevalidatingAuthenticationStateProvider.cs",
+              "DocumentMoniker": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\Components\\Account\\IdentityRevalidatingAuthenticationStateProvider.cs",
+              "RelativeDocumentMoniker": "Blazor\\CabarlesBlazor\\Components\\Account\\IdentityRevalidatingAuthenticationStateProvider.cs",
+              "ToolTip": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\Components\\Account\\IdentityRevalidatingAuthenticationStateProvider.cs",
+              "RelativeToolTip": "Blazor\\CabarlesBlazor\\Components\\Account\\IdentityRevalidatingAuthenticationStateProvider.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T03:00:46.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "IdentityRedirectManager.cs",
+              "DocumentMoniker": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\Components\\Account\\IdentityRedirectManager.cs",
+              "RelativeDocumentMoniker": "Blazor\\CabarlesBlazor\\Components\\Account\\IdentityRedirectManager.cs",
+              "ToolTip": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\Components\\Account\\IdentityRedirectManager.cs",
+              "RelativeToolTip": "Blazor\\CabarlesBlazor\\Components\\Account\\IdentityRedirectManager.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T03:00:40.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "IdentityNoOpEmailSender.cs",
+              "DocumentMoniker": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\Components\\Account\\IdentityNoOpEmailSender.cs",
+              "RelativeDocumentMoniker": "Blazor\\CabarlesBlazor\\Components\\Account\\IdentityNoOpEmailSender.cs",
+              "ToolTip": "D:\\New folder\\CabarlesIPT102\\Blazor\\CabarlesBlazor\\Components\\Account\\IdentityNoOpEmailSender.cs",
+              "RelativeToolTip": "Blazor\\CabarlesBlazor\\Components\\Account\\IdentityNoOpEmailSender.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T03:00:32.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "D:\\New folder\\CabarlesIPT102\\Repository\\Interfaces\\IRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\Interfaces\\IRepository.cs",
+              "ToolTip": "D:\\New folder\\CabarlesIPT102\\Repository\\Interfaces\\IRepository.cs",
+              "RelativeToolTip": "Repository\\Interfaces\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T09:30:24.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Framework.csproj",
+              "DocumentMoniker": "D:\\New folder\\CabarlesIPT102\\Framework\\Framework.csproj",
+              "RelativeDocumentMoniker": "Framework\\Framework.csproj",
+              "ToolTip": "D:\\New folder\\CabarlesIPT102\\Framework\\Framework.csproj",
+              "RelativeToolTip": "Framework\\Framework.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-02T00:22:39.031Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+D:\New folder\CabarlesIPT102\StudentData\bin\Debug\StudentData.dacpac
+D:\New folder\CabarlesIPT102\StudentData\bin\Debug\StudentData.dll
+D:\New folder\CabarlesIPT102\StudentData\bin\Debug\StudentData.pdb
+D:\New folder\CabarlesIPT102\StudentData\obj\Debug\StudentData.sqlproj.AssemblyReference.cache
+D:\New folder\CabarlesIPT102\StudentData\obj\Debug\Model.xml
+D:\New folder\CabarlesIPT102\StudentData\obj\Debug\refactor.xml
+D:\New folder\CabarlesIPT102\StudentData\obj\Debug\postdeploy.sql
+D:\New folder\CabarlesIPT102\StudentData\obj\Debug\predeploy.sql
+D:\New folder\CabarlesIPT102\StudentData\obj\Debug\StudentData.dll
+D:\New folder\CabarlesIPT102\StudentData\obj\Debug\StudentData.pdb
